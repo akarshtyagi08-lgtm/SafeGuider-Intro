@@ -56,3 +56,14 @@
 - **Hair & Clothing:**
   - Hair is drawn in grouped, flowing chunks/ribbons with dark base fills (`#14151A`) and minimal, stylized glossy highlight streaks (`#2C323D` or rim-tinted).
   - Clothing relies on authentic everyday silhouettes (kurtas with subtle tonal embroidery, denim jeans, dark cotton sarees, hoodies/jackets) with minimal, purposeful fold lines.
+
+
+---
+
+## 5. Depth, Backgrounds & Camera Composition
+- **Layering:** Separate foreground characters, midground street props (shutters, scooters, streetlights), and blurred background city/sky planes for 2.5D parallax.
+- **Depth of Field:** Apply moderate-to-heavy Gaussian blur to background layers during close-ups and over-the-shoulder phone shots.
+- **Camera Language:** Slow push-ins/Ken Burns zooms on establishing shots, low-angle framing for tension, subtle handheld shake ramping up during the chase, hard cuts into the empty *gali*.
+
+## 6. Nano Banana 3 Prompt Suffix (Characters Only)
+`2D motion comic illustration, clean uniform dark ink outlines (#121216, 2-4px), flat cel-shaded colors with subtle soft gradient shading, semi-realistic South Asian proportions (7-7.5 heads), muted night-ready clothing saturation, cool blue-slate night rim light (#6AA8D4), zero halftone dots, true transparent PNG background, no checkerboard.`
